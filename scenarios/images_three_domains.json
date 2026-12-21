@@ -1,0 +1,225 @@
+{
+ "_comment": [
+  "A camera on a quadrotor, a WAM-V and a BlueROV2, in the weather of a date."
+ ],
+ "world_file": "energy.world",
+ "renderer_unity": true,
+ "record_csv": true,
+ "record_bag": [
+  "/energy/wamv_xdyn0/inspection/image",
+  "/energy/renderer_poses",
+  "/energy/wamv_xdyn0/navigation",
+  "/energy/wamv_xdyn0/ais_sensor/ais",
+  "/energy/wave_spectrum",
+  "/aerialWorld/wind",
+  "/energy/x500_kinematic0/inspection/image",
+  "/energy/bluerov_transect0/inspection/image",
+  "/aerialWorld/x500_kinematic0/inspection/image",
+  "/aerialWorld/bluerov_transect0/inspection/image"
+ ],
+ "weather": {
+  "date": "2024-08-10T12:00",
+  "place": {
+   "lat": 50.25,
+   "lon": -4.25
+  },
+  "seed": 2
+ },
+ "agents": [
+  {
+   "id": "x500_kinematic",
+   "class": "X500_inspection",
+   "nb_agents": 1,
+   "sdf_file": "model-battery.sdf",
+   "xdyn": false,
+   "spawn": {
+    "x": 320.0,
+    "y": -336.0,
+    "z": 30.0,
+    "yaw": 0.0
+   },
+   "tick_rate_hz": 2.0,
+   "missions": [
+    {
+     "id": "navigation",
+     "type": "action",
+     "task": "navigation",
+     "params": {}
+    },
+    {
+     "id": "path",
+     "type": "action",
+     "task": "guidance_los_polyline",
+     "params": {
+      "waypoints": [
+       [
+        60.0,
+        0.0,
+        -30.0
+       ],
+       [
+        60.0,
+        60.0,
+        -30.0
+       ],
+       [
+        0.0,
+        60.0,
+        -30.0
+       ]
+      ],
+      "z_start_m": -30.0,
+      "u_setpoint_ms": 2.0,
+      "lookahead_m": 5.0
+     }
+    },
+    {
+     "id": "control",
+     "type": "action",
+     "task": "control",
+     "params": {}
+    },
+    {
+     "id": "allocation",
+     "type": "action",
+     "task": "kinematic_allocation",
+     "params": {
+      "w_gain": 0.05
+     }
+    }
+   ]
+  },
+  {
+   "id": "wamv_xdyn",
+   "class": "WamvInspection",
+   "nb_agents": 1,
+   "xdyn": true,
+   "spawn": {
+    "x": 316.0,
+    "y": -276.0,
+    "z": -0.078,
+    "yaw": 0.0
+   },
+   "tick_rate_hz": 1.0,
+   "missions": [
+    {
+     "id": "navigation",
+     "type": "action",
+     "task": "navigation",
+     "params": {}
+    },
+    {
+     "id": "path",
+     "type": "action",
+     "task": "guidance_los_polyline",
+     "params": {
+      "waypoints": [
+       [
+        60.0,
+        0.0,
+        0.0
+       ],
+       [
+        60.0,
+        30.0,
+        0.0
+       ],
+       [
+        0.0,
+        30.0,
+        0.0
+       ]
+      ],
+      "z_start_m": 0.0,
+      "u_setpoint_ms": 1.0,
+      "lookahead_m": 10.0
+     }
+    },
+    {
+     "id": "control",
+     "type": "action",
+     "task": "wamv_control",
+     "params": {
+      "kp_psi": 1200.0,
+      "ki_psi": 40.0,
+      "kd_psi": 0.0,
+      "n_max_nm": 300.0,
+      "kp_u": 300.0,
+      "ki_u": 60.0,
+      "kd_u": 0.0,
+      "f_max_n": 500.0,
+      "hold_radius_m": 3.0
+     }
+    },
+    {
+     "id": "allocation",
+     "type": "action",
+     "task": "wamv_allocation",
+     "params": {
+      "t_max_n": 250.0
+     }
+    }
+   ]
+  },
+  {
+   "id": "bluerov_transect",
+   "class": "Bluerov2_heavy_current_inspection",
+   "nb_agents": 1,
+   "xdyn": true,
+   "spawn": {
+    "x": 324.0,
+    "y": -251.0,
+    "z": -10.0,
+    "yaw": 0.0
+   },
+   "tick_rate_hz": 1.0,
+   "missions": [
+    {
+     "id": "navigation",
+     "type": "action",
+     "task": "bluerov_navigation",
+     "params": {}
+    },
+    {
+     "id": "crossing_layers",
+     "type": "action",
+     "task": "bluerov_guidance_los_polyline",
+     "params": {
+      "waypoints": [
+       [
+        60.0,
+        0.0,
+        10.0
+       ],
+       [
+        60.0,
+        60.0,
+        10.0
+       ],
+       [
+        0.0,
+        60.0,
+        10.0
+       ]
+      ],
+      "z_start_m": 10.0,
+      "u_setpoint_ms": 0.5,
+      "lookahead_m": 5.0
+     }
+    },
+    {
+     "id": "control",
+     "type": "action",
+     "task": "bluerov_control",
+     "params": {}
+    },
+    {
+     "id": "allocation",
+     "type": "action",
+     "task": "bluerov_allocation",
+     "params": {}
+    }
+   ]
+  }
+ ]
+}

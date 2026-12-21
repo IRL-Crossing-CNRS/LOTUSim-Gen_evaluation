@@ -1,0 +1,84 @@
+{
+ "_comment": [
+  "Quadrotor on a path with two turns, guidance pure_pursuit."
+ ],
+ "world_file": "energy.world",
+ "renderer_unity": false,
+ "record_csv": true,
+ "record_bag": [
+  "/energy/renderer_poses"
+ ],
+ "weather": {
+  "date": "2024-08-10T12:00",
+  "place": {
+   "lat": 50.25,
+   "lon": -4.25
+  },
+  "seed": 2
+ },
+ "agents": [
+  {
+   "id": "x500_kinematic",
+   "class": "X500",
+   "nb_agents": 1,
+   "sdf_file": "model-battery.sdf",
+   "xdyn": false,
+   "spawn": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 30.0,
+    "yaw": 0.0
+   },
+   "tick_rate_hz": 2.0,
+   "missions": [
+    {
+     "id": "navigation",
+     "type": "action",
+     "task": "navigation",
+     "params": {}
+    },
+    {
+     "id": "path",
+     "type": "action",
+     "task": "guidance_pure_pursuit_polyline",
+     "params": {
+      "waypoints": [
+       [
+        60.0,
+        0.0,
+        -30.0
+       ],
+       [
+        60.0,
+        60.0,
+        -30.0
+       ],
+       [
+        0.0,
+        60.0,
+        -30.0
+       ]
+      ],
+      "z_start_m": -30.0,
+      "u_setpoint_ms": 2.0,
+      "lookahead_m": 5.0
+     }
+    },
+    {
+     "id": "control",
+     "type": "action",
+     "task": "control",
+     "params": {}
+    },
+    {
+     "id": "allocation",
+     "type": "action",
+     "task": "kinematic_allocation",
+     "params": {
+      "w_gain": 0.05
+     }
+    }
+   ]
+  }
+ ]
+}

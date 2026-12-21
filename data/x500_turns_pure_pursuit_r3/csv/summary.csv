@@ -1,0 +1,2 @@
+agent_name,sensors,actuators,start_lat,start_lon,final_target_lat,final_target_lon,mission_complete,final_arrival_error_m,final_arrival_error_pct,max_cross_track_error_m,min_sonar_distance_m,distinct_obstacles_detected,time_in_sonar_contact_s,battery_start_pct,battery_end_pct,run_start_sim_time_s,run_end_sim_time_s,run_duration_s,world_ref_lat,world_ref_lon,world_ref_alt
+x500_kinematic0,battery,thrusters,50.32879167,-4.19522667,50.32879167,-4.19438404,1,2.254,3.76,6.739,,0,0.00,99.9946517944336,89.06401824951172,1.200,101.100,99.900,50.32879167,-4.19522667,0.000

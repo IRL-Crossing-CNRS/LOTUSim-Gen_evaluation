@@ -1,0 +1,43 @@
+{
+ "_comment": [
+  "Drifting WAM-V, Beaufort 4: does its heave follow the water?"
+ ],
+ "world_file": "energy.world",
+ "renderer_unity": false,
+ "record_csv": true,
+ "record_bag": [
+  "/energy/renderer_poses"
+ ],
+ "weather": {
+  "beaufort": 4,
+  "seed": 2,
+  "current": {
+   "speed_ms": 0.0,
+   "direction_deg": 0.0
+  },
+  "seabed_m": 400
+ },
+ "agents": [
+  {
+   "id": "wamv_xdyn",
+   "class": "Wamv",
+   "nb_agents": 1,
+   "xdyn": true,
+   "spawn": {
+    "x": 20.0,
+    "y": 0.0,
+    "z": -0.078,
+    "yaw": 0.0
+   },
+   "tick_rate_hz": 1.0,
+   "missions": [
+    {
+     "id": "navigation",
+     "type": "action",
+     "task": "navigation",
+     "params": {}
+    }
+   ]
+  }
+ ]
+}

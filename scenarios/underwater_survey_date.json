@@ -1,0 +1,119 @@
+{
+ "_comment": [
+  "A BlueROV2 crosses the current layers and an LRAUV holds station, in the weather of a date."
+ ],
+ "world_file": "energy.world",
+ "renderer_unity": false,
+ "record_csv": true,
+ "record_bag": [
+  "/energy/renderer_poses"
+ ],
+ "weather": {
+  "date": "2024-08-10T12:00",
+  "place": {
+   "lat": 50.25,
+   "lon": -4.25
+  },
+  "seed": 2
+ },
+ "agents": [
+  {
+   "id": "bluerov_transect",
+   "class": "Bluerov2_heavy_current",
+   "nb_agents": 1,
+   "xdyn": true,
+   "spawn": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": -3.0,
+    "yaw": 0.0
+   },
+   "tick_rate_hz": 1.0,
+   "missions": [
+    {
+     "id": "navigation",
+     "type": "action",
+     "task": "bluerov_navigation",
+     "params": {}
+    },
+    {
+     "id": "crossing_layers",
+     "type": "action",
+     "task": "bluerov_guidance_los",
+     "params": {
+      "z_start_m": 3.0,
+      "z_end_m": 55.0,
+      "x_end_m": 200.0,
+      "y_end_m": 0.0,
+      "u_setpoint_ms": 0.5,
+      "lookahead_m": 5.0
+     }
+    },
+    {
+     "id": "control",
+     "type": "action",
+     "task": "bluerov_control",
+     "params": {}
+    },
+    {
+     "id": "allocation",
+     "type": "action",
+     "task": "bluerov_allocation",
+     "params": {}
+    },
+    {
+     "id": "metrics",
+     "type": "action",
+     "task": "bluerov_metrics_recorder",
+     "params": {
+      "output_dir": "results/current_examples",
+      "run_name": "transect_ekman"
+     }
+    }
+   ]
+  },
+  {
+   "id": "lrauv_xdyn",
+   "class": "Lrauv",
+   "nb_agents": 1,
+   "xdyn": true,
+   "spawn": {
+    "x": 30.0,
+    "y": 0.0,
+    "z": -10.0,
+    "yaw": 0.0
+   },
+   "tick_rate_hz": 1.0,
+   "missions": [
+    {
+     "id": "navigation",
+     "type": "action",
+     "task": "navigation",
+     "params": {}
+    },
+    {
+     "id": "hold",
+     "type": "action",
+     "task": "guidance_hold",
+     "params": {
+      "z_setpoint_m": 15.0,
+      "psi_setpoint_deg": 0.0,
+      "hold_origin": true
+     }
+    },
+    {
+     "id": "control",
+     "type": "action",
+     "task": "lrauv_control",
+     "params": {}
+    },
+    {
+     "id": "allocation",
+     "type": "action",
+     "task": "lrauv_allocation",
+     "params": {}
+    }
+   ]
+  }
+ ]
+}

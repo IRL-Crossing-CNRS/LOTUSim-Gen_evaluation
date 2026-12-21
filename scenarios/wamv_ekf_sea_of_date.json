@@ -1,0 +1,101 @@
+{
+  "_comment": [
+    "The WAM-V mission of wave_examples/wamv_sea_of_date.json with its navigation block",
+    "replaced by robot_localization's EKF (ROS 2 package, unmodified), fed by a noisy position fix",
+    "(1 m) and a noisy IMU (heading 1 deg) from the gnss_imu task. Start the filter beside the",
+    "scenario: see README.md. The renderer is off: the comparison is about navigation."
+  ],
+  "world_file": "energy.world",
+  "weather": {
+    "date": "2024-08-10T12:00",
+    "place": {
+      "lat": 50.25,
+      "lon": -4.25
+    },
+    "seed": 2
+  },
+  "renderer_unity": false,
+  "record_csv": true,
+  "agents": [
+    {
+      "id": "wamv_xdyn",
+      "class": "Wamv",
+      "nb_agents": 1,
+      "xdyn": true,
+      "spawn": {
+        "x": 20.0,
+        "y": 0.0,
+        "z": -0.078,
+        "yaw": 0.0
+      },
+      "tick_rate_hz": 1.0,
+      "missions": [
+        {
+          "id": "sensors",
+          "type": "action",
+          "task": "gnss_imu",
+          "params": {
+            "gnss_rate_hz": 5.0,
+            "gnss_sigma_m": 1.0,
+            "imu_rate_hz": 50.0,
+            "heading_sigma_deg": 1.0,
+            "tilt_sigma_deg": 0.5,
+            "gyro_sigma_rad_s": 0.005,
+            "seed": 1
+          }
+        },
+        {
+          "id": "path",
+          "type": "action",
+          "task": "guidance_los_polyline",
+          "params": {
+            "waypoints": [
+              [
+                60.0,
+                0.0,
+                0.0
+              ],
+              [
+                60.0,
+                30.0,
+                0.0
+              ],
+              [
+                0.0,
+                30.0,
+                0.0
+              ]
+            ],
+            "z_start_m": 0.0,
+            "u_setpoint_ms": 1.0,
+            "lookahead_m": 10.0
+          }
+        },
+        {
+          "id": "control",
+          "type": "action",
+          "task": "wamv_control",
+          "params": {
+            "kp_psi": 1200.0,
+            "ki_psi": 40.0,
+            "kd_psi": 0.0,
+            "n_max_nm": 300.0,
+            "kp_u": 300.0,
+            "ki_u": 60.0,
+            "kd_u": 0.0,
+            "f_max_n": 500.0,
+            "hold_radius_m": 3.0
+          }
+        },
+        {
+          "id": "allocation",
+          "type": "action",
+          "task": "wamv_allocation",
+          "params": {
+            "t_max_n": 250.0
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,4 @@
+repeat,rendered_minus_exact_m,left_out_m,smoothing_m,delay_m,rest_m,smoothing_sigma_m,delay_s,heave_minus_exact_m
+1,0.045,0.026,0.023,0.01,0.027,1.6,0.04,0.032
+2,0.045,0.027,0.022,0.008,0.026,1.6,0.03,0.032
+3,0.043,0.027,0.02,0.011,0.026,1.5,0.04,0.033

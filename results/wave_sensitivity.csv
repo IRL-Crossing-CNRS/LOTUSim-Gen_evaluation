@@ -1,0 +1,7 @@
+force,frequencies_x_directions,components,heave_std_over_water_std,correlation,solver_wall_s_for_300_s
+force05,16x4,36,0.984,0.9969,15.3
+force05,32x8,135,0.992,0.9979,42.9
+force05,64x16,536,0.989,0.9982,143.5
+force08,16x4,36,0.996,0.9996,13.7
+force08,32x8,135,0.998,0.9996,31.2
+force08,64x16,536,0.997,0.9996,124.8

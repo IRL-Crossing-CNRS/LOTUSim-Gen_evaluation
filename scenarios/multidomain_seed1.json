@@ -1,0 +1,360 @@
+{
+ "_comment": [
+  "multidomain_weather_change on the sea of seed 1."
+ ],
+ "world_file": "energy.world",
+ "renderer_unity": false,
+ "record_csv": true,
+ "record_bag": [
+  "/energy/renderer_poses"
+ ],
+ "weather": {
+  "beaufort": 3,
+  "ramp_s": 30,
+  "schedule": [
+   {
+    "t_s": 140,
+    "beaufort": 6
+   }
+  ],
+  "seed": 1,
+  "current": {
+   "speed_ms": 0.0,
+   "direction_deg": 0.0
+  },
+  "seabed_m": 400
+ },
+ "agents": [
+  {
+   "id": "x500_px4_patrol",
+   "class": "X500",
+   "nb_agents": 1,
+   "spawn": {
+    "x": 350,
+    "y": 50,
+    "z": 0.23,
+    "yaw": 0.0
+   },
+   "px4": true,
+   "px4_control": "offboard",
+   "sdf_file": "model.sdf",
+   "xdyn": false,
+   "missions": [
+    {
+     "id": "turbine_patrol",
+     "type": "action",
+     "task": "px4_offboard_patrol",
+     "params": {
+      "spawn": {
+       "x": 350,
+       "y": 50,
+       "z": 0.23
+      },
+      "waypoints": [
+       {
+        "name": "wind_turbine_1",
+        "x": 307.5,
+        "y": -29.5,
+        "z": 85.02798
+       },
+       {
+        "name": "wind_turbine_2",
+        "x": 207.5,
+        "y": -29.5,
+        "z": 85.02798
+       },
+       {
+        "name": "wind_turbine_3",
+        "x": 107.5,
+        "y": -29.5,
+        "z": 85.02798
+       },
+       {
+        "name": "wind_turbine_4",
+        "x": 7.5,
+        "y": -29.5,
+        "z": 85.02798
+       },
+       {
+        "name": "wind_turbine_5",
+        "x": -107.5,
+        "y": -29.5,
+        "z": 85.02798
+       },
+       {
+        "name": "wind_turbine_6",
+        "x": -207.5,
+        "y": -29.5,
+        "z": 85.02798
+       },
+       {
+        "name": "wind_turbine_7",
+        "x": -307.5,
+        "y": -29.5,
+        "z": 85.02798
+       },
+       {
+        "name": "wind_turbine_7_back",
+        "x": -307.5,
+        "y": 30.5,
+        "z": 85.02798
+       },
+       {
+        "name": "wind_turbine_6_back",
+        "x": -207.5,
+        "y": 30.5,
+        "z": 85.02798
+       },
+       {
+        "name": "wind_turbine_5_back",
+        "x": -107.5,
+        "y": 30.5,
+        "z": 85.02798
+       },
+       {
+        "name": "wind_turbine_4_back",
+        "x": 7.5,
+        "y": 30.5,
+        "z": 85.02798
+       },
+       {
+        "name": "wind_turbine_3_back",
+        "x": 107.5,
+        "y": 30.5,
+        "z": 85.02798
+       },
+       {
+        "name": "wind_turbine_2_back",
+        "x": 207.5,
+        "y": 30.5,
+        "z": 85.02798
+       },
+       {
+        "name": "wind_turbine_1_back",
+        "x": 307.5,
+        "y": 30.5,
+        "z": 85.02798
+       },
+       {
+        "name": "wind_turbine_1",
+        "x": 307.5,
+        "y": -29.5,
+        "z": 85.02798
+       },
+       {
+        "name": "wind_turbine_2",
+        "x": 207.5,
+        "y": -29.5,
+        "z": 85.02798
+       },
+       {
+        "name": "wind_turbine_3",
+        "x": 107.5,
+        "y": -29.5,
+        "z": 85.02798
+       },
+       {
+        "name": "wind_turbine_4",
+        "x": 7.5,
+        "y": -29.5,
+        "z": 85.02798
+       },
+       {
+        "name": "wind_turbine_5",
+        "x": -107.5,
+        "y": -29.5,
+        "z": 85.02798
+       },
+       {
+        "name": "wind_turbine_6",
+        "x": -207.5,
+        "y": -29.5,
+        "z": 85.02798
+       },
+       {
+        "name": "wind_turbine_7",
+        "x": -307.5,
+        "y": -29.5,
+        "z": 85.02798
+       },
+       {
+        "name": "wind_turbine_7_back",
+        "x": -307.5,
+        "y": 30.5,
+        "z": 85.02798
+       },
+       {
+        "name": "wind_turbine_6_back",
+        "x": -207.5,
+        "y": 30.5,
+        "z": 85.02798
+       },
+       {
+        "name": "wind_turbine_5_back",
+        "x": -107.5,
+        "y": 30.5,
+        "z": 85.02798
+       },
+       {
+        "name": "wind_turbine_4_back",
+        "x": 7.5,
+        "y": 30.5,
+        "z": 85.02798
+       },
+       {
+        "name": "wind_turbine_3_back",
+        "x": 107.5,
+        "y": 30.5,
+        "z": 85.02798
+       },
+       {
+        "name": "wind_turbine_2_back",
+        "x": 207.5,
+        "y": 30.5,
+        "z": 85.02798
+       },
+       {
+        "name": "wind_turbine_1_back",
+        "x": 307.5,
+        "y": 30.5,
+        "z": 85.02798
+       },
+       {
+        "name": "wind_turbine_1",
+        "x": 307.5,
+        "y": -29.5,
+        "z": 85.02798
+       },
+       {
+        "name": "wind_turbine_2",
+        "x": 207.5,
+        "y": -29.5,
+        "z": 85.02798
+       },
+       {
+        "name": "wind_turbine_3",
+        "x": 107.5,
+        "y": -29.5,
+        "z": 85.02798
+       },
+       {
+        "name": "wind_turbine_4",
+        "x": 7.5,
+        "y": -29.5,
+        "z": 85.02798
+       },
+       {
+        "name": "wind_turbine_5",
+        "x": -107.5,
+        "y": -29.5,
+        "z": 85.02798
+       },
+       {
+        "name": "wind_turbine_6",
+        "x": -207.5,
+        "y": -29.5,
+        "z": 85.02798
+       },
+       {
+        "name": "wind_turbine_7",
+        "x": -307.5,
+        "y": -29.5,
+        "z": 85.02798
+       },
+       {
+        "name": "wind_turbine_7_back",
+        "x": -307.5,
+        "y": 30.5,
+        "z": 85.02798
+       },
+       {
+        "name": "wind_turbine_6_back",
+        "x": -207.5,
+        "y": 30.5,
+        "z": 85.02798
+       },
+       {
+        "name": "wind_turbine_5_back",
+        "x": -107.5,
+        "y": 30.5,
+        "z": 85.02798
+       },
+       {
+        "name": "wind_turbine_4_back",
+        "x": 7.5,
+        "y": 30.5,
+        "z": 85.02798
+       },
+       {
+        "name": "wind_turbine_3_back",
+        "x": 107.5,
+        "y": 30.5,
+        "z": 85.02798
+       },
+       {
+        "name": "wind_turbine_2_back",
+        "x": 207.5,
+        "y": 30.5,
+        "z": 85.02798
+       },
+       {
+        "name": "wind_turbine_1_back",
+        "x": 307.5,
+        "y": 30.5,
+        "z": 85.02798
+       }
+      ],
+      "loop": true,
+      "hold_radius_m": 8.0,
+      "takeoff_alt_m": 15.0,
+      "start_time_s": 60.0,
+      "setpoint_rate_hz": 50.0
+     }
+    }
+   ]
+  },
+  {
+   "id": "wamv_xdyn",
+   "class": "Wamv",
+   "nb_agents": 1,
+   "xdyn": true,
+   "spawn": {
+    "x": 20.0,
+    "y": 0.0,
+    "z": -0.078,
+    "yaw": 0.0
+   },
+   "tick_rate_hz": 20.0,
+   "mission_start_s": 3.0,
+   "missions": [
+    {
+     "id": "navigation",
+     "type": "action",
+     "task": "navigation",
+     "params": {}
+    }
+   ]
+  },
+  {
+   "id": "mine_drift",
+   "class": "Mine",
+   "nb_agents": 1,
+   "xdyn": true,
+   "spawn": {
+    "x": 0.0,
+    "y": -40.0,
+    "z": -10.0,
+    "yaw": 0.0
+   },
+   "tick_rate_hz": 1.0,
+   "missions": [
+    {
+     "id": "navigation",
+     "type": "action",
+     "task": "navigation",
+     "params": {}
+    }
+   ]
+  }
+ ]
+}

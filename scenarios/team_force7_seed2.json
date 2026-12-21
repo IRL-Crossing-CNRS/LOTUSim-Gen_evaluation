@@ -1,0 +1,444 @@
+{
+ "_comment": [
+  "Quadrotor, WAM-V and BlueROV2 on their paths at Beaufort 7, sea of seed 2."
+ ],
+ "world_file": "energy.world",
+ "renderer_unity": false,
+ "record_csv": true,
+ "record_bag": [
+  "/energy/renderer_poses"
+ ],
+ "weather": {
+  "beaufort": 7,
+  "seed": 2,
+  "current": {
+   "speed_ms": 0.0,
+   "direction_deg": 0.0
+  },
+  "seabed_m": 400
+ },
+ "agents": [
+  {
+   "id": "x500_px4_patrol",
+   "class": "X500",
+   "nb_agents": 1,
+   "spawn": {
+    "x": 350,
+    "y": 50,
+    "z": 0.23,
+    "yaw": 0.0
+   },
+   "px4": true,
+   "px4_control": "offboard",
+   "sdf_file": "model.sdf",
+   "xdyn": false,
+   "missions": [
+    {
+     "id": "turbine_patrol",
+     "type": "action",
+     "task": "px4_offboard_patrol",
+     "params": {
+      "spawn": {
+       "x": 350,
+       "y": 50,
+       "z": 0.23
+      },
+      "waypoints": [
+       {
+        "name": "wind_turbine_1",
+        "x": 307.5,
+        "y": -29.5,
+        "z": 85.02798
+       },
+       {
+        "name": "wind_turbine_2",
+        "x": 207.5,
+        "y": -29.5,
+        "z": 85.02798
+       },
+       {
+        "name": "wind_turbine_3",
+        "x": 107.5,
+        "y": -29.5,
+        "z": 85.02798
+       },
+       {
+        "name": "wind_turbine_4",
+        "x": 7.5,
+        "y": -29.5,
+        "z": 85.02798
+       },
+       {
+        "name": "wind_turbine_5",
+        "x": -107.5,
+        "y": -29.5,
+        "z": 85.02798
+       },
+       {
+        "name": "wind_turbine_6",
+        "x": -207.5,
+        "y": -29.5,
+        "z": 85.02798
+       },
+       {
+        "name": "wind_turbine_7",
+        "x": -307.5,
+        "y": -29.5,
+        "z": 85.02798
+       },
+       {
+        "name": "wind_turbine_7_back",
+        "x": -307.5,
+        "y": 30.5,
+        "z": 85.02798
+       },
+       {
+        "name": "wind_turbine_6_back",
+        "x": -207.5,
+        "y": 30.5,
+        "z": 85.02798
+       },
+       {
+        "name": "wind_turbine_5_back",
+        "x": -107.5,
+        "y": 30.5,
+        "z": 85.02798
+       },
+       {
+        "name": "wind_turbine_4_back",
+        "x": 7.5,
+        "y": 30.5,
+        "z": 85.02798
+       },
+       {
+        "name": "wind_turbine_3_back",
+        "x": 107.5,
+        "y": 30.5,
+        "z": 85.02798
+       },
+       {
+        "name": "wind_turbine_2_back",
+        "x": 207.5,
+        "y": 30.5,
+        "z": 85.02798
+       },
+       {
+        "name": "wind_turbine_1_back",
+        "x": 307.5,
+        "y": 30.5,
+        "z": 85.02798
+       },
+       {
+        "name": "wind_turbine_1",
+        "x": 307.5,
+        "y": -29.5,
+        "z": 85.02798
+       },
+       {
+        "name": "wind_turbine_2",
+        "x": 207.5,
+        "y": -29.5,
+        "z": 85.02798
+       },
+       {
+        "name": "wind_turbine_3",
+        "x": 107.5,
+        "y": -29.5,
+        "z": 85.02798
+       },
+       {
+        "name": "wind_turbine_4",
+        "x": 7.5,
+        "y": -29.5,
+        "z": 85.02798
+       },
+       {
+        "name": "wind_turbine_5",
+        "x": -107.5,
+        "y": -29.5,
+        "z": 85.02798
+       },
+       {
+        "name": "wind_turbine_6",
+        "x": -207.5,
+        "y": -29.5,
+        "z": 85.02798
+       },
+       {
+        "name": "wind_turbine_7",
+        "x": -307.5,
+        "y": -29.5,
+        "z": 85.02798
+       },
+       {
+        "name": "wind_turbine_7_back",
+        "x": -307.5,
+        "y": 30.5,
+        "z": 85.02798
+       },
+       {
+        "name": "wind_turbine_6_back",
+        "x": -207.5,
+        "y": 30.5,
+        "z": 85.02798
+       },
+       {
+        "name": "wind_turbine_5_back",
+        "x": -107.5,
+        "y": 30.5,
+        "z": 85.02798
+       },
+       {
+        "name": "wind_turbine_4_back",
+        "x": 7.5,
+        "y": 30.5,
+        "z": 85.02798
+       },
+       {
+        "name": "wind_turbine_3_back",
+        "x": 107.5,
+        "y": 30.5,
+        "z": 85.02798
+       },
+       {
+        "name": "wind_turbine_2_back",
+        "x": 207.5,
+        "y": 30.5,
+        "z": 85.02798
+       },
+       {
+        "name": "wind_turbine_1_back",
+        "x": 307.5,
+        "y": 30.5,
+        "z": 85.02798
+       },
+       {
+        "name": "wind_turbine_1",
+        "x": 307.5,
+        "y": -29.5,
+        "z": 85.02798
+       },
+       {
+        "name": "wind_turbine_2",
+        "x": 207.5,
+        "y": -29.5,
+        "z": 85.02798
+       },
+       {
+        "name": "wind_turbine_3",
+        "x": 107.5,
+        "y": -29.5,
+        "z": 85.02798
+       },
+       {
+        "name": "wind_turbine_4",
+        "x": 7.5,
+        "y": -29.5,
+        "z": 85.02798
+       },
+       {
+        "name": "wind_turbine_5",
+        "x": -107.5,
+        "y": -29.5,
+        "z": 85.02798
+       },
+       {
+        "name": "wind_turbine_6",
+        "x": -207.5,
+        "y": -29.5,
+        "z": 85.02798
+       },
+       {
+        "name": "wind_turbine_7",
+        "x": -307.5,
+        "y": -29.5,
+        "z": 85.02798
+       },
+       {
+        "name": "wind_turbine_7_back",
+        "x": -307.5,
+        "y": 30.5,
+        "z": 85.02798
+       },
+       {
+        "name": "wind_turbine_6_back",
+        "x": -207.5,
+        "y": 30.5,
+        "z": 85.02798
+       },
+       {
+        "name": "wind_turbine_5_back",
+        "x": -107.5,
+        "y": 30.5,
+        "z": 85.02798
+       },
+       {
+        "name": "wind_turbine_4_back",
+        "x": 7.5,
+        "y": 30.5,
+        "z": 85.02798
+       },
+       {
+        "name": "wind_turbine_3_back",
+        "x": 107.5,
+        "y": 30.5,
+        "z": 85.02798
+       },
+       {
+        "name": "wind_turbine_2_back",
+        "x": 207.5,
+        "y": 30.5,
+        "z": 85.02798
+       },
+       {
+        "name": "wind_turbine_1_back",
+        "x": 307.5,
+        "y": 30.5,
+        "z": 85.02798
+       }
+      ],
+      "loop": true,
+      "hold_radius_m": 8.0,
+      "takeoff_alt_m": 15.0,
+      "start_time_s": 60.0,
+      "setpoint_rate_hz": 50.0
+     }
+    }
+   ]
+  },
+  {
+   "id": "wamv_xdyn",
+   "class": "Wamv",
+   "nb_agents": 1,
+   "xdyn": true,
+   "spawn": {
+    "x": 20.0,
+    "y": 0.0,
+    "z": -0.078,
+    "yaw": 0.0
+   },
+   "tick_rate_hz": 20.0,
+   "mission_start_s": 3.0,
+   "missions": [
+    {
+     "id": "navigation",
+     "type": "action",
+     "task": "navigation",
+     "params": {}
+    },
+    {
+     "id": "path",
+     "type": "action",
+     "task": "guidance_los_polyline",
+     "params": {
+      "waypoints": [
+       [
+        130.0,
+        0.0,
+        0.0
+       ],
+       [
+        130.0,
+        40.0,
+        0.0
+       ],
+       [
+        0.0,
+        40.0,
+        0.0
+       ]
+      ],
+      "z_start_m": 0.0,
+      "u_setpoint_ms": 1.0,
+      "lookahead_m": 10.0
+     }
+    },
+    {
+     "id": "control",
+     "type": "action",
+     "task": "wamv_control",
+     "params": {
+      "kp_psi": 1200.0,
+      "ki_psi": 40.0,
+      "kd_psi": 0.0,
+      "n_max_nm": 300.0,
+      "kp_u": 300.0,
+      "ki_u": 60.0,
+      "kd_u": 0.0,
+      "f_max_n": 500.0,
+      "hold_radius_m": 3.0
+     }
+    },
+    {
+     "id": "allocation",
+     "type": "action",
+     "task": "wamv_allocation",
+     "params": {
+      "t_max_n": 250.0
+     }
+    }
+   ]
+  },
+  {
+   "id": "bluerov_transect",
+   "class": "Bluerov2_heavy_current",
+   "nb_agents": 1,
+   "xdyn": true,
+   "spawn": {
+    "x": -30.0,
+    "y": 0.0,
+    "z": -10.0,
+    "yaw": 0.0
+   },
+   "tick_rate_hz": 20.0,
+   "missions": [
+    {
+     "id": "navigation",
+     "type": "action",
+     "task": "bluerov_navigation",
+     "params": {}
+    },
+    {
+     "id": "crossing_layers",
+     "type": "action",
+     "task": "bluerov_guidance_los_polyline",
+     "params": {
+      "waypoints": [
+       [
+        60.0,
+        0.0,
+        10.0
+       ],
+       [
+        60.0,
+        60.0,
+        10.0
+       ],
+       [
+        0.0,
+        60.0,
+        10.0
+       ]
+      ],
+      "z_start_m": 10.0,
+      "u_setpoint_ms": 0.5,
+      "lookahead_m": 5.0
+     }
+    },
+    {
+     "id": "control",
+     "type": "action",
+     "task": "bluerov_control",
+     "params": {}
+    },
+    {
+     "id": "allocation",
+     "type": "action",
+     "task": "bluerov_allocation",
+     "params": {}
+    }
+   ],
+   "mission_start_s": 3.0
+  }
+ ]
+}

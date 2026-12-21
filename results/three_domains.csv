@@ -1,0 +1,4 @@
+domain,rate_hz,mean_latency_s,max_latency_s
+aerial,2.75,0.061,0.134
+surface,2.76,0.061,0.208
+underwater,2.76,0.063,0.191

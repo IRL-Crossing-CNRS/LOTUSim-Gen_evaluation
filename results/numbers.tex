@@ -1,0 +1,323 @@
+% One number per line: \setresult{name}{value}. A value changed here changes wherever \result{name} appears.
+% analyze.py rewrites this file from data/.
+
+% First scenario: change of weather, three domains
+\setresult{multi_lean_before}                       {8.7 $\pm$ 0.0}
+\setresult{multi_lean_after}                        {22.6 $\pm$ 0.0}
+\setresult{multi_lean_before_mean}                  {8.7}
+\setresult{multi_lean_after_mean}                   {22.6}
+\setresult{multi_heave_before}                      {0.13 $\pm$ 0.03}
+\setresult{multi_heave_after}                       {0.74 $\pm$ 0.06}
+\setresult{multi_heave_before_mean}                 {0.13}
+\setresult{multi_heave_after_mean}                  {0.74}
+\setresult{multi_drift_before}                      {0.012 $\pm$ 0.000}
+\setresult{multi_drift_after}                       {0.088 $\pm$ 0.000}
+\setresult{multi_drift_before_mean}                 {0.012}
+\setresult{multi_drift_after_mean}                  {0.088}
+\setresult{multi_lean_ratio}                        {2.72}
+\setresult{multi_wind_ratio}                        {2.80}
+\setresult{multi_spread_aerial_m}                   {1.29}
+\setresult{multi_path_aerial_m}                     {0.28}
+\setresult{multi_spread_surface_m}                  {0.19}
+\setresult{multi_path_surface_m}                    {0.18}
+\setresult{multi_spread_underwater_m}               {0.02}
+\setresult{multi_path_underwater_m}                 {0.00}
+
+% Repeats with identical wave components
+\setresult{repeat_identical}                        {2}
+\setresult{repeat_total}                            {2}
+
+% Second scenario: underwater survey
+\setresult{survey_spread_rov_m}                     {0.12}
+\setresult{survey_path_rov_m}                       {0.03}
+\setresult{survey_spread_auv_m}                     {0.01}
+\setresult{survey_path_auv_m}                       {0.00}
+
+% Third scenario: wakes
+\setresult{wakes_spread_aerial_m}                   {2.31}
+\setresult{wakes_path_aerial_m}                     {0.36}
+\setresult{wakes_spread_surface_m}                  {1.23}
+\setresult{wakes_path_surface_m}                    {0.99}
+
+% Drifting WAM-V across Beaufort forces
+\setresult{sea_states_from_force_5_min_correlation} {0.998}
+\setresult{sea_states_max_steepness}                {0.022}
+\setresult{sea_states_first_diverged_force}         {8}
+
+% Shared environment
+\setresult{images_shared_sea_correlation}           {0.97 $\pm$ 0.00}
+\setresult{images_shared_sea_corr}                  {0.97}
+\setresult{images_shared_sea_rms_m}                 {0.05 $\pm$ 0.00}
+
+% Separate seas
+\setresult{images_separate_seas_correlation}        {$-$0.06 $\pm$ 0.00}
+\setresult{images_separate_seas_corr}               {$-$0.06}
+\setresult{images_separate_seas_rms_m}              {0.29 $\pm$ 0.00}
+
+% Shared and separate seas, by force
+\setresult{seas_shared_3_corr}                      {0.93 $\pm$ 0.01}
+\setresult{seas_shared_3_rms}                       {0.05 $\pm$ 0.00}
+\setresult{seas_shared_3_water}                     {0.13 $\pm$ 0.01}
+\setresult{seas_shared_3_corr_mean}                 {0.93}
+\setresult{seas_shared_3_rms_mean}                  {0.05}
+\setresult{seas_heave_3}                            {0.15 $\pm$ 0.01}
+\setresult{seas_separate_3_corr}                    {0.05 $\pm$ 0.29}
+\setresult{seas_separate_3_rms}                     {0.18 $\pm$ 0.03}
+\setresult{seas_separate_3_water}                   {0.12 $\pm$ 0.02}
+\setresult{seas_separate_3_corr_mean}               {0.05}
+\setresult{seas_separate_3_rms_mean}                {0.18}
+\setresult{seas_native_3_corr}                      {0.00 $\pm$ 0.07}
+\setresult{seas_native_3_rms}                       {0.19 $\pm$ 0.01}
+\setresult{seas_native_3_water}                     {0.13 $\pm$ 0.00}
+\setresult{seas_native_3_corr_mean}                 {0.00}
+\setresult{seas_native_3_rms_mean}                  {0.19}
+\setresult{seas_diff_3_corr}                        {0.88 [0.52, 1.24]}
+\setresult{seas_diff_3_rms}                         {$-$0.13 [$-$0.16, $-$0.10]}
+\setresult{seas_diff_native_3_corr}                 {0.93 [0.85, 1.01]}
+\setresult{seas_diff_native_3_rms}                  {$-$0.14 [$-$0.15, $-$0.13]}
+\setresult{seas_shared_5_corr}                      {0.98 $\pm$ 0.00}
+\setresult{seas_shared_5_rms}                       {0.08 $\pm$ 0.01}
+\setresult{seas_shared_5_water}                     {0.45 $\pm$ 0.05}
+\setresult{seas_shared_5_corr_mean}                 {0.98}
+\setresult{seas_shared_5_rms_mean}                  {0.08}
+\setresult{seas_heave_5}                            {0.47 $\pm$ 0.05}
+\setresult{seas_separate_5_corr}                    {$-$0.10 $\pm$ 0.20}
+\setresult{seas_separate_5_rms}                     {0.69 $\pm$ 0.09}
+\setresult{seas_separate_5_water}                   {0.45 $\pm$ 0.04}
+\setresult{seas_separate_5_corr_mean}               {$-$0.10}
+\setresult{seas_separate_5_rms_mean}                {0.69}
+\setresult{seas_native_5_corr}                      {0.01 $\pm$ 0.06}
+\setresult{seas_native_5_rms}                       {0.61 $\pm$ 0.04}
+\setresult{seas_native_5_water}                     {0.39 $\pm$ 0.00}
+\setresult{seas_native_5_corr_mean}                 {0.01}
+\setresult{seas_native_5_rms_mean}                  {0.61}
+\setresult{seas_diff_5_corr}                        {1.09 [0.84, 1.34]}
+\setresult{seas_diff_5_rms}                         {$-$0.60 [$-$0.71, $-$0.50]}
+\setresult{seas_diff_native_5_corr}                 {0.98 [0.90, 1.05]}
+\setresult{seas_diff_native_5_rms}                  {$-$0.53 [$-$0.58, $-$0.48]}
+\setresult{seas_shared_7_corr}                      {0.99 $\pm$ 0.00}
+\setresult{seas_shared_7_rms}                       {0.12 $\pm$ 0.01}
+\setresult{seas_shared_7_water}                     {0.94 $\pm$ 0.10}
+\setresult{seas_shared_7_corr_mean}                 {0.99}
+\setresult{seas_shared_7_rms_mean}                  {0.12}
+\setresult{seas_heave_7}                            {0.95 $\pm$ 0.10}
+\setresult{seas_separate_7_corr}                    {0.06 $\pm$ 0.22}
+\setresult{seas_separate_7_rms}                     {1.30 $\pm$ 0.08}
+\setresult{seas_separate_7_water}                   {0.96 $\pm$ 0.11}
+\setresult{seas_separate_7_corr_mean}               {0.06}
+\setresult{seas_separate_7_rms_mean}                {1.30}
+\setresult{seas_native_7_corr}                      {$-$0.01 $\pm$ 0.11}
+\setresult{seas_native_7_rms}                       {1.23 $\pm$ 0.10}
+\setresult{seas_native_7_water}                     {0.78 $\pm$ 0.01}
+\setresult{seas_native_7_corr_mean}                 {$-$0.01}
+\setresult{seas_native_7_rms_mean}                  {1.23}
+\setresult{seas_diff_7_corr}                        {0.93 [0.66, 1.21]}
+\setresult{seas_diff_7_rms}                         {$-$1.18 [$-$1.28, $-$1.07]}
+\setresult{seas_diff_native_7_corr}                 {1.00 [0.86, 1.14]}
+\setresult{seas_diff_native_7_rms}                  {$-$1.11 [$-$1.24, $-$0.99]}
+
+% Through a change of weather
+\setresult{change_corr_before}                      {0.93 $\pm$ 0.00}
+\setresult{change_corr_during}                      {0.99 $\pm$ 0.00}
+\setresult{change_corr_after}                       {0.99 $\pm$ 0.00}
+
+% Rendered water against the exact sum
+\setresult{render_total_m}                          {0.044}
+\setresult{render_left_out_m}                       {0.027}
+\setresult{render_smoothing_m}                      {0.022}
+\setresult{render_delay_m}                          {0.010}
+\setresult{render_rest_m}                           {0.026}
+\setresult{render_sigma_m}                          {1.6}
+\setresult{render_delay_s}                          {0.04}
+\setresult{render_heave_exact_m}                    {0.032}
+
+% Images against poses
+\setresult{pairing_images}                          {2582}
+\setresult{pairing_max_s}                           {0.05}
+\setresult{pairing_latency_mean_s}                  {0.05}
+\setresult{pairing_latency_max_s}                   {0.17}
+
+% Navigation replaced
+\setresult{nav_path_reference}                      {1.14 $\pm$ 0.01}
+\setresult{nav_path_ekf}                            {1.18 $\pm$ 0.39}
+\setresult{nav_estimate_ekf}                        {0.82 $\pm$ 0.04}
+
+% Distance to the path by force, three domains
+\setresult{team_aerial_2}                           {0.89 $\pm$ 0.01}
+\setresult{team_aerial_3}                           {0.93 $\pm$ 0.01}
+\setresult{team_aerial_4}                           {1.00 $\pm$ 0.01}
+\setresult{team_aerial_5}                           {1.10 $\pm$ 0.01}
+\setresult{team_aerial_6}                           {1.35 $\pm$ 0.02}
+\setresult{team_aerial_7}                           {1.54 $\pm$ 0.00}
+\setresult{team_surface_2}                          {0.78 $\pm$ 0.08}
+\setresult{team_surface_3}                          {0.80 $\pm$ 0.12}
+\setresult{team_surface_4}                          {0.75 $\pm$ 0.03}
+\setresult{team_surface_5}                          {0.78 $\pm$ 0.05}
+\setresult{team_surface_6}                          {0.88 $\pm$ 0.01}
+\setresult{team_surface_7}                          {1.21 $\pm$ 0.12}
+\setresult{team_underwater_2}                       {0.17 $\pm$ 0.00}
+\setresult{team_underwater_3}                       {0.18 $\pm$ 0.00}
+\setresult{team_underwater_4}                       {0.24 $\pm$ 0.00}
+\setresult{team_underwater_5}                       {0.38 $\pm$ 0.00}
+\setresult{team_underwater_6}                       {0.63 $\pm$ 0.00}
+\setresult{team_underwater_7}                       {0.98 $\pm$ 0.00}
+\setresult{team_repeat_sd_aerial}                   {0.016}
+\setresult{team_growth_aerial}                      {0.65}
+\setresult{team_repeat_sd_surface}                  {0.006}
+\setresult{team_growth_surface}                     {0.42}
+\setresult{team_repeat_sd_underwater}               {0.001}
+\setresult{team_growth_underwater}                  {0.80}
+\setresult{team_repeat_sd_max}                      {0.016}
+\setresult{team_growth_min}                         {0.42}
+\setresult{team_growth_max}                         {0.80}
+\setresult{team_seed_sd_surface_7}                  {0.12}
+\setresult{team_seed_over_repeat_surface_7}         {20}
+\setresult{team_los_predicted_y}                    {0.41}
+\setresult{team_los_measured_y}                     {0.43}
+\setresult{team_los_predicted_x}                    {0.77}
+\setresult{team_los_measured_x}                     {0.77}
+
+% Underwater drift against the recorded current
+\setresult{drift_rms_mm_s}                          {0.0}
+\setresult{drift_current_max_ms}                    {0.11}
+\setresult{drift_depths}                            {6}
+
+% Guidance replaced, under water
+\setresult{guid_mean_los}                           {0.35 $\pm$ 0.04}
+\setresult{guid_max_los}                            {0.78 $\pm$ 0.06}
+\setresult{guid_legs_los}                           {0.37 $\pm$ 0.07}
+\setresult{guid_offset_los}                         {0.37 $\pm$ 0.07}
+\setresult{guid_mean_pure_pursuit}                  {0.34 $\pm$ 0.05}
+\setresult{guid_max_pure_pursuit}                   {0.87 $\pm$ 0.21}
+\setresult{guid_legs_pure_pursuit}                  {0.36 $\pm$ 0.07}
+\setresult{guid_offset_pure_pursuit}                {0.36 $\pm$ 0.07}
+\setresult{guid_mean_ilos}                          {0.20 $\pm$ 0.02}
+\setresult{guid_max_ilos}                           {0.77 $\pm$ 0.06}
+\setresult{guid_legs_ilos}                          {0.18 $\pm$ 0.10}
+\setresult{guid_offset_ilos}                        {0.16 $\pm$ 0.10}
+\setresult{guid_diff_mean}                          {$-$0.00 [$-$0.02, 0.01]}
+\setresult{guid_diff_max}                           {0.09 [$-$0.14, 0.32]}
+\setresult{guid_diff_legs}                          {$-$0.01 [$-$0.03, 0.00]}
+\setresult{guid_diff_offset}                        {$-$0.01 [$-$0.03, 0.00]}
+\setresult{guid_diff_ilos_mean}                     {$-$0.15 [$-$0.20, $-$0.10]}
+\setresult{guid_diff_ilos_max}                      {$-$0.01 [$-$0.05, 0.03]}
+\setresult{guid_diff_ilos_legs}                     {$-$0.20 [$-$0.26, $-$0.13]}
+\setresult{guid_diff_ilos_offset}                   {$-$0.21 [$-$0.27, $-$0.15]}
+
+% Guidance replaced, in the air
+\setresult{guid_air_mean_los}                       {2.65 $\pm$ 0.01}
+\setresult{guid_air_max_los}                        {7.29 $\pm$ 0.10}
+\setresult{guid_air_legs_los}                       {1.62 $\pm$ 0.01}
+\setresult{guid_air_offset_los}                     {0.90 $\pm$ 0.01}
+\setresult{guid_air_mean_pure_pursuit}              {2.32 $\pm$ 0.11}
+\setresult{guid_air_max_pure_pursuit}               {6.70 $\pm$ 0.09}
+\setresult{guid_air_legs_pure_pursuit}              {1.54 $\pm$ 0.28}
+\setresult{guid_air_offset_pure_pursuit}            {1.41 $\pm$ 0.32}
+
+% One camera per domain
+\setresult{domains_aerial_rate_hz}                  {2.75}
+\setresult{domains_aerial_latency_s}                {0.06}
+\setresult{domains_aerial_pair_s}                   {0.05}
+\setresult{domains_surface_rate_hz}                 {2.76}
+\setresult{domains_surface_latency_s}               {0.06}
+\setresult{domains_surface_pair_s}                  {0.05}
+\setresult{domains_underwater_rate_hz}              {2.76}
+\setresult{domains_underwater_latency_s}            {0.06}
+\setresult{domains_underwater_pair_s}               {0.05}
+\setresult{domains_rate_hz}                         {2.8}
+\setresult{domains_latency_mean_s}                  {0.06}
+\setresult{domains_latency_max_s}                   {0.21}
+\setresult{domains_pair_max_s}                      {0.05}
+\setresult{domains_figure_time_s}                   {21}
+\setresult{domains_figure_spread_s}                 {0.02}
+
+% Real-time factor
+\setresult{rtf_min}                                 {0.997}
+\setresult{rtf_runs}                                {149}
+
+% Cost of the runs
+\setresult{perf_multi_rtf}                          {0.998}
+\setresult{perf_multi_cpu}                          {5}
+\setresult{perf_multi_mem}                          {15.1}
+\setresult{perf_images_rtf}                         {0.999}
+\setresult{perf_images_cpu}                         {10}
+\setresult{perf_images_mem}                         {14.0}
+\setresult{perf_nobag_rtf}                          {0.999}
+\setresult{perf_nobag_cpu}                          {8}
+\setresult{perf_nobag_mem}                          {15.0}
+\setresult{perf_ekf_rtf}                            {0.999}
+\setresult{perf_ekf_cpu}                            {5}
+\setresult{perf_ekf_mem}                            {12.0}
+
+% Recorded streams
+\setresult{dataset_image_rate_hz}                   {2.74}
+
+% Discretisation of the sea
+\setresult{sens_force05_16x4_components}            {36}
+\setresult{sens_force05_16x4_corr}                  {0.997}
+\setresult{sens_force05_16x4_wall}                  {15}
+\setresult{sens_force05_32x8_components}            {135}
+\setresult{sens_force05_32x8_corr}                  {0.998}
+\setresult{sens_force05_32x8_wall}                  {43}
+\setresult{sens_force05_64x16_components}           {536}
+\setresult{sens_force05_64x16_corr}                 {0.998}
+\setresult{sens_force05_64x16_wall}                 {144}
+\setresult{sens_force08_16x4_components}            {36}
+\setresult{sens_force08_16x4_corr}                  {1.000}
+\setresult{sens_force08_16x4_wall}                  {14}
+\setresult{sens_force08_32x8_components}            {135}
+\setresult{sens_force08_32x8_corr}                  {1.000}
+\setresult{sens_force08_32x8_wall}                  {31}
+\setresult{sens_force08_64x16_components}           {536}
+\setresult{sens_force08_64x16_corr}                 {1.000}
+\setresult{sens_force08_64x16_wall}                 {125}
+
+% images_native_sea
+\setresult{images_native_sea_correlation}           {$-$0.03 $\pm$ 0.01}
+\setresult{images_native_sea_corr}                  {$-$0.03}
+\setresult{images_native_sea_rms_m}                 {0.30 $\pm$ 0.00}
+
+% wamv_guid
+\setresult{wamv_guid_legs_los}                      {0.56 $\pm$ 0.06}
+\setresult{wamv_guid_whole_los}                     {0.88 $\pm$ 0.04}
+\setresult{wamv_guid_offset_los}                    {0.38 $\pm$ 0.12}
+\setresult{wamv_guid_swing_los}                     {0.54 $\pm$ 0.05}
+\setresult{wamv_guid_legs_ilos}                     {0.47 $\pm$ 0.03}
+\setresult{wamv_guid_whole_ilos}                    {0.81 $\pm$ 0.06}
+\setresult{wamv_guid_offset_ilos}                   {0.12 $\pm$ 0.05}
+\setresult{wamv_guid_swing_ilos}                    {0.57 $\pm$ 0.04}
+\setresult{wamv_guid_legs_los_ekf}                  {0.58 $\pm$ 0.08}
+\setresult{wamv_guid_whole_los_ekf}                 {0.81 $\pm$ 0.07}
+\setresult{wamv_guid_offset_los_ekf}                {0.40 $\pm$ 0.16}
+\setresult{wamv_guid_swing_los_ekf}                 {0.54 $\pm$ 0.04}
+\setresult{wamv_guid_legs_ilos_ekf}                 {0.48 $\pm$ 0.02}
+\setresult{wamv_guid_whole_ilos_ekf}                {0.79 $\pm$ 0.05}
+\setresult{wamv_guid_offset_ilos_ekf}               {0.15 $\pm$ 0.08}
+\setresult{wamv_guid_swing_ilos_ekf}                {0.57 $\pm$ 0.04}
+\setresult{wamv_guid_diff_ilos}                     {$-$0.09 [$-$0.20, 0.01]}
+\setresult{wamv_guid_diff_ilos_whole}               {$-$0.08 [$-$0.19, 0.04]}
+\setresult{wamv_guid_diff_ilos_offset}              {$-$0.26 [$-$0.38, $-$0.14]}
+\setresult{wamv_guid_diff_ilos_swing}               {0.03 [$-$0.03, 0.09]}
+\setresult{wamv_guid_diff_ekf_los}                  {0.01 [$-$0.03, 0.05]}
+\setresult{wamv_guid_diff_ekf_los_whole}            {$-$0.08 [$-$0.13, $-$0.02]}
+\setresult{wamv_guid_diff_ekf_los_offset}           {0.02 [$-$0.03, 0.08]}
+\setresult{wamv_guid_diff_ekf_los_swing}            {0.00 [$-$0.03, 0.03]}
+\setresult{wamv_guid_diff_ekf_ilos}                 {0.01 [$-$0.05, 0.06]}
+\setresult{wamv_guid_diff_ekf_ilos_whole}           {$-$0.01 [$-$0.11, 0.08]}
+\setresult{wamv_guid_diff_ekf_ilos_offset}          {0.04 [$-$0.04, 0.11]}
+\setresult{wamv_guid_diff_ekf_ilos_swing}           {$-$0.00 [$-$0.05, 0.04]}
+\setresult{wamv_guid_interaction}                   {$-$0.01 [$-$0.06, 0.04]}
+\setresult{wamv_guid_interaction_whole}             {0.06 [$-$0.06, 0.18]}
+\setresult{wamv_guid_estimate_ekf}                  {0.79 $\pm$ 0.03}
+\setresult{wamv_guid_estimate_ekf_mean}             {0.79}
+\setresult{wamv_guid_estimate_memory_s}             {1.0}
+\setresult{wamv_guid_estimate_20s_m}                {0.14}
+
+% scen
+\setresult{scen_files}                              {118}
+\setresult{scen_vehicles}                           {five}
+
+% clocks
+\setresult{clocks_runs}                             {27}
+\setresult{clocks_offset_max_s}                     {1.04}
+\setresult{clocks_drift_max_s}                      {1.05}

@@ -1,0 +1,7 @@
+topic,messages,duration_s,rate_hz
+/aerialWorld/wind,322,321.0,1.0
+/energy/renderer_poses,3159,315.8,10.0
+/energy/wamv_xdyn0/ais_sensor/ais,314,313.0,1.0
+/energy/wamv_xdyn0/inspection/image,862,313.0,2.75
+/energy/wamv_xdyn0/navigation,6262,313.0,20.0
+/energy/wave_spectrum,323,322.0,1.0

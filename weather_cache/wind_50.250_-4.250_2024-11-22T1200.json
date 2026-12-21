@@ -1,0 +1,9 @@
+{
+  "east_ms": 8.27,
+  "north_ms": -4.86,
+  "height_m": 10.0,
+  "source": "cmems_obs-wind_glo_phy_nrt_l4_0.125deg_PT1H",
+  "time": "2024-11-22 12:00:00",
+  "lat": 50.1875,
+  "lon": -4.3125
+}

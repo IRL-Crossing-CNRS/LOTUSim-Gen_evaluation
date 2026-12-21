@@ -1,0 +1,81 @@
+{
+ "_comment": [
+  "BlueROV2 on a path with two turns, guidance integral line of sight, weather of 2025-05-20T12:00."
+ ],
+ "world_file": "energy.world",
+ "renderer_unity": false,
+ "record_csv": true,
+ "record_bag": [
+  "/energy/renderer_poses"
+ ],
+ "weather": {
+  "date": "2025-05-20T12:00",
+  "place": {
+   "lat": 50.25,
+   "lon": -4.25
+  },
+  "seed": 2
+ },
+ "agents": [
+  {
+   "id": "bluerov_transect",
+   "class": "Bluerov2_heavy_current",
+   "nb_agents": 1,
+   "xdyn": true,
+   "spawn": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": -10.0,
+    "yaw": 0.0
+   },
+   "tick_rate_hz": 1.0,
+   "missions": [
+    {
+     "id": "navigation",
+     "type": "action",
+     "task": "bluerov_navigation",
+     "params": {}
+    },
+    {
+     "id": "crossing_layers",
+     "type": "action",
+     "task": "bluerov_guidance_ilos_polyline",
+     "params": {
+      "waypoints": [
+       [
+        60.0,
+        0.0,
+        10.0
+       ],
+       [
+        60.0,
+        60.0,
+        10.0
+       ],
+       [
+        0.0,
+        60.0,
+        10.0
+       ]
+      ],
+      "z_start_m": 10.0,
+      "u_setpoint_ms": 0.5,
+      "lookahead_m": 5.0
+     }
+    },
+    {
+     "id": "control",
+     "type": "action",
+     "task": "bluerov_control",
+     "params": {}
+    },
+    {
+     "id": "allocation",
+     "type": "action",
+     "task": "bluerov_allocation",
+     "params": {}
+    }
+   ]
+  }
+ ]
+}

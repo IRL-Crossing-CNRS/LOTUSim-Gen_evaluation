@@ -1,0 +1,147 @@
+{
+ "_comment": [
+  "Drifters at six depths in the weather of a date: their drift against the current profile of that date."
+ ],
+ "world_file": "energy.world",
+ "renderer_unity": false,
+ "record_csv": true,
+ "record_bag": [
+  "/energy/renderer_poses"
+ ],
+ "weather": {
+  "date": "2024-08-10T12:00",
+  "place": {
+   "lat": 50.25,
+   "lon": -4.25
+  },
+  "seed": 2
+ },
+ "agents": [
+  {
+   "id": "mine_2m",
+   "class": "Mine",
+   "nb_agents": 1,
+   "xdyn": true,
+   "spawn": {
+    "x": 0.0,
+    "y": -40.0,
+    "z": -2.0,
+    "yaw": 0.0
+   },
+   "tick_rate_hz": 1.0,
+   "missions": [
+    {
+     "id": "navigation",
+     "type": "action",
+     "task": "navigation",
+     "params": {}
+    }
+   ]
+  },
+  {
+   "id": "mine_5m",
+   "class": "Mine",
+   "nb_agents": 1,
+   "xdyn": true,
+   "spawn": {
+    "x": 15.0,
+    "y": -40.0,
+    "z": -5.0,
+    "yaw": 0.0
+   },
+   "tick_rate_hz": 1.0,
+   "missions": [
+    {
+     "id": "navigation",
+     "type": "action",
+     "task": "navigation",
+     "params": {}
+    }
+   ]
+  },
+  {
+   "id": "mine_10m",
+   "class": "Mine",
+   "nb_agents": 1,
+   "xdyn": true,
+   "spawn": {
+    "x": 30.0,
+    "y": -40.0,
+    "z": -10.0,
+    "yaw": 0.0
+   },
+   "tick_rate_hz": 1.0,
+   "missions": [
+    {
+     "id": "navigation",
+     "type": "action",
+     "task": "navigation",
+     "params": {}
+    }
+   ]
+  },
+  {
+   "id": "mine_20m",
+   "class": "Mine",
+   "nb_agents": 1,
+   "xdyn": true,
+   "spawn": {
+    "x": 45.0,
+    "y": -40.0,
+    "z": -20.0,
+    "yaw": 0.0
+   },
+   "tick_rate_hz": 1.0,
+   "missions": [
+    {
+     "id": "navigation",
+     "type": "action",
+     "task": "navigation",
+     "params": {}
+    }
+   ]
+  },
+  {
+   "id": "mine_40m",
+   "class": "Mine",
+   "nb_agents": 1,
+   "xdyn": true,
+   "spawn": {
+    "x": 60.0,
+    "y": -40.0,
+    "z": -40.0,
+    "yaw": 0.0
+   },
+   "tick_rate_hz": 1.0,
+   "missions": [
+    {
+     "id": "navigation",
+     "type": "action",
+     "task": "navigation",
+     "params": {}
+    }
+   ]
+  },
+  {
+   "id": "mine_80m",
+   "class": "Mine",
+   "nb_agents": 1,
+   "xdyn": true,
+   "spawn": {
+    "x": 75.0,
+    "y": -40.0,
+    "z": -80.0,
+    "yaw": 0.0
+   },
+   "tick_rate_hz": 1.0,
+   "missions": [
+    {
+     "id": "navigation",
+     "type": "action",
+     "task": "navigation",
+     "params": {}
+    }
+   ]
+  }
+ ]
+}
